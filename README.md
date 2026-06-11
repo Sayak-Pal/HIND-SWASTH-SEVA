@@ -1,7 +1,7 @@
 ---
 
 🔗 Live Link
-[https://hss-3z.vercel.app/](https://hss-3z.vercel.app/)
+[[https://hss-3z.vercel.app/](https://hsschatbot-64rp.vercel.app/)]
 
 ---
 
